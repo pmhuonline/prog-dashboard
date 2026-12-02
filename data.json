@@ -1,6 +1,6 @@
 {
   "title": "Program Metrics",
-  "updated": "2026-12-01T07:25:09+00:00",
+  "updated": "2026-12-02T05:10:34+00:00",
   "sections": [
     {
       "name": "VSI Reports",
@@ -9,11 +9,11 @@
       "figures": [
         {
           "label": "Performances",
-          "value": 4162
+          "value": 4163
         },
         {
           "label": "Individuals Reached",
-          "value": 25846
+          "value": 25851
         },
         {
           "label": "Partner Organizations",
@@ -117,7 +117,7 @@
             },
             {
               "name": "No",
-              "value": 674,
+              "value": 675,
               "color": "live"
             }
           ]
@@ -131,7 +131,7 @@
       "figures": [
         {
           "label": "Lessons",
-          "value": 7145
+          "value": 7150
         },
         {
           "label": "Current Enrollment",
@@ -311,12 +311,12 @@
           "items": [
             {
               "name": "Yes",
-              "value": 70,
+              "value": 71,
               "color": "accent"
             },
             {
               "name": "No",
-              "value": 668,
+              "value": 672,
               "color": "live"
             }
           ]
