@@ -1,6 +1,6 @@
 {
   "title": "Program Metrics",
-  "updated": "2026-12-08T11:27:39+00:00",
+  "updated": "2026-12-08T22:45:34+00:00",
   "sections": [
     {
       "name": "VSI Reports",
@@ -131,7 +131,7 @@
       "figures": [
         {
           "label": "Lessons",
-          "value": 7150
+          "value": 7172
         },
         {
           "label": "Current Enrollment",
@@ -251,7 +251,7 @@
               [
                 "Peter K",
                 "Kenya",
-                "Viola"
+                "Viola, Violin"
               ],
               [
                 "Sama S",
@@ -311,12 +311,12 @@
           "items": [
             {
               "name": "Yes",
-              "value": 71,
+              "value": 74,
               "color": "accent"
             },
             {
               "name": "No",
-              "value": 672,
+              "value": 691,
               "color": "live"
             }
           ]
