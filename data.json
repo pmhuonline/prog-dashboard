@@ -1,6 +1,6 @@
 {
   "title": "Program Metrics",
-  "updated": "2026-12-10T10:56:36+00:00",
+  "updated": "2026-12-11T04:01:33+00:00",
   "sections": [
     {
       "name": "VSI Reports",
@@ -131,7 +131,7 @@
       "figures": [
         {
           "label": "Lessons",
-          "value": 7172
+          "value": 7178
         },
         {
           "label": "Current Enrollment",
@@ -316,7 +316,7 @@
             },
             {
               "name": "No",
-              "value": 691,
+              "value": 697,
               "color": "live"
             }
           ]
