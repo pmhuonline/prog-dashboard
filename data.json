@@ -1,6 +1,6 @@
 {
   "title": "Program Metrics",
-  "updated": "2026-12-16T01:42:49+00:00",
+  "updated": "2026-12-16T12:57:45+00:00",
   "sections": [
     {
       "name": "VSI Reports",
@@ -9,11 +9,11 @@
       "figures": [
         {
           "label": "Performances",
-          "value": 4176
+          "value": 4177
         },
         {
           "label": "Individuals Reached",
-          "value": 25925
+          "value": 25935
         },
         {
           "label": "Partner Organizations",
@@ -117,7 +117,7 @@
             },
             {
               "name": "No",
-              "value": 687,
+              "value": 688,
               "color": "live"
             }
           ]
@@ -131,11 +131,11 @@
       "figures": [
         {
           "label": "Lessons",
-          "value": 7178
+          "value": 7203
         },
         {
           "label": "Current Enrollment",
-          "value": 28,
+          "value": 29,
           "table": {
             "columns": [
               "Student",
@@ -156,7 +156,12 @@
               [
                 "Alvin P",
                 "Kenya",
-                "Viola"
+                "Viola, Violin"
+              ],
+              [
+                "Ann A",
+                "Kenya",
+                "French Horn"
               ],
               [
                 "Aref D",
@@ -289,7 +294,7 @@
         },
         {
           "label": "Current Instructors",
-          "value": 10,
+          "value": 11,
           "items": [
             "Alexandros Darna",
             "Donald Speer",
@@ -300,6 +305,7 @@
             "Luke Henderson",
             "Nicole Lam",
             "Peter Dudek",
+            "Rachel Nierenberg",
             "Samuel Budish"
           ],
           "link_text": "Instructor roster"
@@ -311,12 +317,12 @@
           "items": [
             {
               "name": "Yes",
-              "value": 74,
+              "value": 77,
               "color": "accent"
             },
             {
               "name": "No",
-              "value": 697,
+              "value": 719,
               "color": "live"
             }
           ]
