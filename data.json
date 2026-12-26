@@ -1,6 +1,6 @@
 {
   "title": "Program Metrics",
-  "updated": "2026-12-26T18:33:06+00:00",
+  "updated": "2026-12-26T22:32:32+00:00",
   "sections": [
     {
       "name": "VSI Reports",
@@ -340,7 +340,37 @@
         },
         {
           "label": "Facilities",
-          "value": null
+          "value": 27,
+          "items": [
+            "Alameda County Santa Rita Jail",
+            "Amity Foundation",
+            "Central California Women's Facility",
+            "Century Regional Detention Facility",
+            "Elmwood Correctional Facility",
+            "High Desert Detention Center",
+            "La Entrada de Los Angeles",
+            "Lovelock Correctional Center",
+            "Manson Youth Institution",
+            "MAP Victorville",
+            "Northern Nevada Correctional Center",
+            "Pitchess Detention Center",
+            "Prototypes HR360",
+            "Rikers Island",
+            "Rite of Passage",
+            "San Bernardino MAP Program",
+            "San Francisco County Jail #2 (CJ2)",
+            "San Francisco County Jail #3 (CJ3)",
+            "Santa Clara Main Jail",
+            "Solano County Jail",
+            "Sonoma County Jail",
+            "Sonoma County Juvenile Hall",
+            "Sonoma Detention Center",
+            "Southern Desert Correctional Center",
+            "The Jericho Project",
+            "Vista Detention Facility",
+            "West Valley Detention Center"
+          ],
+          "link_text": "Our facilities"
         },
         {
           "label": "Compositions",
