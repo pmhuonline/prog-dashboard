@@ -1,6 +1,6 @@
 {
   "title": "Program Metrics",
-  "updated": "2026-12-29T10:13:22+00:00",
+  "updated": "2026-12-29T18:24:34+00:00",
   "sections": [
     {
       "name": "VSI Reports",
@@ -9,11 +9,11 @@
       "figures": [
         {
           "label": "Performances",
-          "value": 4182
+          "value": 4183
         },
         {
           "label": "Individuals Reached",
-          "value": 25965
+          "value": 25968
         },
         {
           "label": "Partner Organizations",
@@ -117,7 +117,7 @@
             },
             {
               "name": "No",
-              "value": 693,
+              "value": 694,
               "color": "live"
             }
           ]
